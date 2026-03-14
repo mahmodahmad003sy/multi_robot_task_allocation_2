@@ -15,6 +15,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649990</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -51,6 +52,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649989</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -94,6 +96,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649988</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.modules.markup_descriptors</PackageName>
 				<ClassName>AreaNodeDescriptor</ClassName>
@@ -111,6 +114,7 @@
 					<Value Class="EntityCodeValue">
 						<IsAgentEntity>false</IsAgentEntity>
 						<EntityEmbeddedObject>
+							<Id>1771957649987</Id>
 							<ActiveObjectClass>
 								<PackageName>robotcontrollaboratory</PackageName>
 								<ClassName>AGV</ClassName>
@@ -122,7 +126,29 @@
 									<ItemName>1772460222369</ItemName>
 								</GenericParameterSubstituteReference>
 							</GenericParameterSubstitute>
-							<Parameters/>
+							<Parameters>
+								<Parameter>
+									<Name><![CDATA[speed]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[charge]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[is_busy]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[parameter]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[load_capacity]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[charge_time]]></Name>
+								</Parameter>
+								<Parameter>
+									<Name><![CDATA[recharge_cycle]]></Name>
+								</Parameter>
+							</Parameters>
 							<ReplicationFlag>true</ReplicationFlag>
 							<Replication Class="CodeValue">
 								<Code><![CDATA[100]]></Code>
@@ -140,6 +166,7 @@
 							</LocationNameCode>
 							<InitializationType>LOAD_FROM_DATABASE</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649986</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -207,6 +234,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649985</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -599,6 +627,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649984</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -635,6 +664,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649983</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -678,6 +708,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649982</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -714,6 +745,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649981</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -757,6 +789,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649980</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -793,6 +826,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649979</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -836,6 +870,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649978</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -872,6 +907,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649977</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -929,6 +965,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649976</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -965,6 +1002,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649975</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1008,6 +1046,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649974</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -1044,6 +1083,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649973</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1087,6 +1127,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649972</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -1171,6 +1212,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649971</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1233,6 +1275,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649970</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1278,6 +1321,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649969</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1300,6 +1344,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649968</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1345,6 +1390,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649967</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1367,6 +1413,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649966</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1412,6 +1459,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649965</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1434,6 +1482,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649964</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1479,6 +1528,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649963</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1501,6 +1551,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649962</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1546,6 +1597,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649961</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1568,6 +1620,7 @@
 						<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 						<Z>0</Z>
 						<EmbeddedObject>
+							<Id>1771957649960</Id>
 							<ActiveObjectClass>
 								<PackageName>com.anylogic.libraries.material_handling</PackageName>
 								<ClassName>PositionOnConveyorDescriptor</ClassName>
@@ -1613,6 +1666,7 @@
 							</LocationNameCode>
 							<InitializationType>SPECIFIED_NUMBER</InitializationType>
 							<InitializationDatabaseTableQuery>
+								<Id>1771957649959</Id>
 								<TableReference/>
 							</InitializationDatabaseTableQuery>
 							<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1787,6 +1841,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649958</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -1823,6 +1878,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649957</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1866,6 +1922,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649956</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -1950,6 +2007,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649955</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2012,6 +2070,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649954</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -2048,6 +2107,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649953</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2091,6 +2151,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649952</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -2175,6 +2236,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649951</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2237,6 +2299,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649950</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -2273,6 +2336,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649949</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2316,6 +2380,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649948</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -2400,6 +2465,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649947</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2462,6 +2528,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649946</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -2498,6 +2565,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649945</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2541,6 +2609,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649944</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -2625,6 +2694,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649943</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2687,6 +2757,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649942</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -2723,6 +2794,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649941</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2766,6 +2838,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649940</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -2850,6 +2923,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649939</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2912,6 +2986,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649938</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -2948,6 +3023,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649937</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -2991,6 +3067,7 @@
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 				<Z>0</Z>
 				<EmbeddedObject>
+					<Id>1771957649936</Id>
 					<ActiveObjectClass>
 						<PackageName>com.anylogic.libraries.material_handling</PackageName>
 						<ClassName>ConveyorPathDescriptor</ClassName>
@@ -3075,6 +3152,7 @@
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>1771957649935</Id>
 						<TableReference/>
 					</InitializationDatabaseTableQuery>
 					<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -3140,6 +3218,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649934</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -3176,6 +3255,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649933</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -14891,6 +14971,7 @@
 		<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 		<Z>0</Z>
 		<EmbeddedObject>
+			<Id>1771957649932</Id>
 			<ActiveObjectClass>
 				<PackageName>com.anylogic.libraries.material_handling</PackageName>
 				<ClassName>ConveyorCustomStationDescriptor</ClassName>
@@ -14927,6 +15008,7 @@
 			</LocationNameCode>
 			<InitializationType>SPECIFIED_NUMBER</InitializationType>
 			<InitializationDatabaseTableQuery>
+				<Id>1771957649931</Id>
 				<TableReference/>
 			</InitializationDatabaseTableQuery>
 			<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -15171,4 +15253,30 @@
 			<Unit Class="SpeedUnits">MPS</Unit>
 		</SpeedLimitValue>
 	</PointNode>
+	<Text>
+		<Id>1773451343663</Id>
+		<Name><![CDATA[Pending_tasks]]></Name>
+		<X>350</X>
+		<Y>500</Y>
+		<Label>
+			<X>0</X>
+			<Y>-10</Y>
+		</Label>
+		<PublicFlag>true</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<DrawMode>SHAPE_DRAW_2D</DrawMode>
+		<EmbeddedIcon>false</EmbeddedIcon>
+		<Z>0</Z>
+		<Rotation>0.0</Rotation>
+		<Color>-16777216</Color>
+		<Text><![CDATA["Pending tasks: " + pendingTasks.size()]]></Text>
+		<TextCode>"Pending tasks: " + pendingTasks.size()</TextCode>
+		<Font>
+			<Name><![CDATA[SansSerif]]></Name>
+			<Size>10</Size>
+			<Style>0</Style>
+		</Font>
+		<Alignment>LEFT</Alignment>
+	</Text>
 </Presentation>

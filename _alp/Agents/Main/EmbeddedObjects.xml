@@ -75,6 +75,7 @@
 				<Value Class="EntityCodeValue">
 					<IsAgentEntity>true</IsAgentEntity>
 					<EntityEmbeddedObject>
+						<Id>1771957649930</Id>
 						<ActiveObjectClass>
 							<PackageName>robotcontrollaboratory</PackageName>
 							<ClassName>AGV</ClassName>
@@ -86,7 +87,29 @@
 								<ItemName>1772460222369</ItemName>
 							</GenericParameterSubstituteReference>
 						</GenericParameterSubstitute>
-						<Parameters/>
+						<Parameters>
+							<Parameter>
+								<Name><![CDATA[speed]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[charge]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[is_busy]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[parameter]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[load_capacity]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[charge_time]]></Name>
+							</Parameter>
+							<Parameter>
+								<Name><![CDATA[recharge_cycle]]></Name>
+							</Parameter>
+						</Parameters>
 						<ReplicationFlag>true</ReplicationFlag>
 						<Replication Class="CodeValue">
 							<Code><![CDATA[100]]></Code>
@@ -104,6 +127,7 @@
 						</LocationNameCode>
 						<InitializationType>LOAD_FROM_DATABASE</InitializationType>
 						<InitializationDatabaseTableQuery>
+							<Id>1771957649929</Id>
 							<TableReference/>
 						</InitializationDatabaseTableQuery>
 						<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -225,6 +249,9 @@
 			<Parameter>
 				<Name><![CDATA[onExitNode]]></Name>
 			</Parameter>
+			<Parameter>
+				<Name><![CDATA[downtimes]]></Name>
+			</Parameter>
 		</Parameters>
 		<ReplicationFlag>false</ReplicationFlag>
 		<Replication Class="CodeValue">
@@ -243,6 +270,7 @@
 		</LocationNameCode>
 		<InitializationType>EMPTY</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649928</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -332,6 +360,7 @@
 		</LocationNameCode>
 		<InitializationType>SPECIFIED_NUMBER</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649927</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -676,6 +705,15 @@
 			<Parameter>
 				<Name><![CDATA[onUnloadingFinished]]></Name>
 			</Parameter>
+			<Parameter>
+				<Name><![CDATA[seizeAtDowntimePolicy]]></Name>
+			</Parameter>
+			<Parameter>
+				<Name><![CDATA[seizeTerminatedTasksEnter]]></Name>
+			</Parameter>
+			<Parameter>
+				<Name><![CDATA[onTaskTerminated]]></Name>
+			</Parameter>
 		</Parameters>
 		<ReplicationFlag>false</ReplicationFlag>
 		<Replication Class="CodeValue">
@@ -694,6 +732,7 @@
 		</LocationNameCode>
 		<InitializationType>SPECIFIED_NUMBER</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649926</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -831,6 +870,7 @@
 				<Value Class="EntityCodeValue">
 					<IsAgentEntity>true</IsAgentEntity>
 					<EntityEmbeddedObject>
+						<Id>1771957649925</Id>
 						<ActiveObjectClass>
 							<PackageName>robotcontrollaboratory</PackageName>
 							<ClassName>Resource</ClassName>
@@ -860,6 +900,7 @@
 						</LocationNameCode>
 						<InitializationType>LOAD_FROM_DATABASE</InitializationType>
 						<InitializationDatabaseTableQuery>
+							<Id>1771957649924</Id>
 							<TableReference/>
 						</InitializationDatabaseTableQuery>
 						<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -927,6 +968,7 @@
 		</LocationNameCode>
 		<InitializationType>SPECIFIED_NUMBER</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649923</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1058,6 +1100,7 @@
 		</LocationNameCode>
 		<InitializationType>SPECIFIED_NUMBER</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649922</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
@@ -1111,6 +1154,7 @@
 		</LocationNameCode>
 		<InitializationType>SPECIFIED_NUMBER</InitializationType>
 		<InitializationDatabaseTableQuery>
+			<Id>1771957649921</Id>
 			<TableReference/>
 		</InitializationDatabaseTableQuery>
 		<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>

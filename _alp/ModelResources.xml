@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ModelResources>
 	<Resource>
+		<Id>1771957649999</Id>
 		<Path>3d/agv.dae</Path>
 		<ReferencedFromUserCode>false</ReferencedFromUserCode>
 		<Location>FILE_SYSTEM</Location>
 	</Resource>
 	<Resource>
+		<Id>1771957649998</Id>
 		<Path>3d/pyramid.dae</Path>
 		<ReferencedFromUserCode>false</ReferencedFromUserCode>
 		<Location>FILE_SYSTEM</Location>
