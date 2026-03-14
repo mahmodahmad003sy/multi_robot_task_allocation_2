@@ -408,7 +408,7 @@
 			<Parameter>
 				<Name><![CDATA[destinationNode]]></Name>
 				<Value Class="CodeValue">
-					<Code><![CDATA[subassemble1_endpoint1]]></Code>
+					<Code><![CDATA[getNodeByName(agent.toNodeName)]]></Code>
 				</Value>
 			</Parameter>
 			<Parameter>
@@ -671,6 +671,9 @@
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[onEnter]]></Name>
+				<Value Class="CodeValue">
+					<Code><![CDATA[traceln("Move task: " + agent.task.configId + " to " + agent.toNodeName);]]></Code>
+				</Value>
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[onAtExit]]></Name>
@@ -704,6 +707,9 @@
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[onUnloadingFinished]]></Name>
+				<Value Class="CodeValue">
+					<Code><![CDATA[completeTask(agent.task);]]></Code>
+				</Value>
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[seizeAtDowntimePolicy]]></Name>
@@ -764,6 +770,9 @@
 		<Parameters>
 			<Parameter>
 				<Name><![CDATA[arrivalType]]></Name>
+				<Value Class="CodeValue">
+					<Code><![CDATA[self.MANUAL]]></Code>
+				</Value>
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[rate]]></Name>
@@ -856,7 +865,7 @@
 			<Parameter>
 				<Name><![CDATA[locationNode]]></Name>
 				<Value Class="CodeValue">
-					<Code><![CDATA[seizing2]]></Code>
+					<Code><![CDATA[getNodeByName(taskToInject.fromNodeName)]]></Code>
 				</Value>
 			</Parameter>
 			<Parameter>
@@ -946,6 +955,21 @@
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[onExit]]></Name>
+				<Value Class="CodeValue">
+					<Code><![CDATA[if (taskToInject == null) return;
+
+agent.task = taskToInject;
+agent.fromNodeName = taskToInject.fromNodeName;
+agent.toNodeName = taskToInject.toNodeName;
+agent.plannedReleaseTime = taskToInject.releaseTime;
+agent.plannedDueTime = taskToInject.dueTime;
+
+traceln("Injected resource for task " + taskToInject.configId
+    + " from " + taskToInject.fromNodeName
+    + " to " + taskToInject.toNodeName);
+
+taskToInject = null;]]></Code>
+				</Value>
 			</Parameter>
 			<Parameter>
 				<Name><![CDATA[onDiscard]]></Name>
