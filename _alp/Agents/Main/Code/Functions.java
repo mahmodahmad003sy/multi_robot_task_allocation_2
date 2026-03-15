@@ -12,6 +12,15 @@ t.taskType = "DELIVERY";
 t.assigned = false;
 t.completed = false;
 
+t.route = getRoute(t.fromNodeName, t.toNodeName);
+
+if (t.route != null) {
+    t.routeId = t.route.routeId;
+    traceln("TASK " + t + " linked to route " + t.routeId);
+} else {
+    traceln("WARNING: no route found for task from " + t.fromNodeName + " to " + t.toNodeName);
+}
+
 pendingTasks.add(t);
 /*ALCODEEND*/}
 
@@ -104,5 +113,30 @@ traceln("Completed task: " + t.configId
     + " from=" + t.fromNodeName
     + " to=" + t.toNodeName
     + " at time=" + time());
+/*ALCODEEND*/}
+
+double createRoute(String  routeId,String  startNodeName,String  endNodeName,ArrayList<String> pathNodeNames,ArrayList<String> nodeActions)
+{/*ALCODESTART::1773530556246*/
+RouteDefinition r = new RouteDefinition();
+
+r.routeId = routeId;
+r.startNodeName = startNodeName;
+r.endNodeName = endNodeName;
+r.pathNodeNames = pathNodeNames;
+r.nodeActions = nodeActions;
+
+routes.add(r);
+
+traceln("ROUTE CREATED: " + routeId + " from " + startNodeName + " to " + endNodeName);
+/*ALCODEEND*/}
+
+RouteDefinition getRoute(String  startNodeName,String  endNodeName)
+{/*ALCODESTART::1773530631694*/
+for (RouteDefinition r : routes) {
+    if (r.startNodeName.equals(startNodeName) && r.endNodeName.equals(endNodeName)) {
+        return r;
+    }
+}
+return null;
 /*ALCODEEND*/}
 

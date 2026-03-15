@@ -94,6 +94,7 @@
 	<CurrentLevel>1772536353068</CurrentLevel>
 	<ConnectionsId>1772536353062</ConnectionsId>
 	<Variables xmlns:al="http://anylogic.com"/>
+	<Functions xmlns:al="http://anylogic.com"/>
 	<AgentLinks>
 		<AgentLink>
 			<Id>1772536353062</Id>

@@ -2,6 +2,59 @@
 <ActiveObjectClass>
 	<Id>1771957665714</Id>
 	<Name><![CDATA[Main]]></Name>
+	<StartupCode><![CDATA[ArrayList<String> n1 = new ArrayList<>();
+n1.add("node10");
+n1.add("node11");
+n1.add("node12");
+
+ArrayList<String> a1 = new ArrayList<>();
+a1.add("STRAIGHT");
+a1.add("TURN_RIGHT");
+a1.add("UNLOAD");
+
+createRoute(
+    "route_seizing4_to_assemblystation1_endpoint2",
+    "seizing4",
+    "assemblystation1_endpoint2",
+    n1,
+    a1
+);
+
+ArrayList<String> n2 = new ArrayList<>();
+n2.add("node21");
+n2.add("node22");
+n2.add("node23");
+
+ArrayList<String> a2 = new ArrayList<>();
+a2.add("STRAIGHT");
+a2.add("STRAIGHT");
+a2.add("UNLOAD");
+
+createRoute(
+    "route_seizing3_to_subassemble2_endpoint3",
+    "seizing3",
+    "subassemble2_endpoint3",
+    n2,
+    a2
+);
+
+ArrayList<String> n3 = new ArrayList<>();
+n3.add("node31");
+n3.add("node32");
+n3.add("node33");
+
+ArrayList<String> a3 = new ArrayList<>();
+a3.add("STRAIGHT");
+a3.add("TURN_LEFT");
+a3.add("UNLOAD");
+
+createRoute(
+    "route_seizing2_to_subassemble6_endpoint3",
+    "seizing2",
+    "subassemble6_endpoint3",
+    n3,
+    a3
+);]]></StartupCode>
 	<Generic>false</Generic>
 	<GenericParameter>
 		<Id>1771957665720</Id>

@@ -27,6 +27,69 @@ end: assemblystation1_endpoint1
 
 So robots follow routes instead of direct teleport navigation.
 
+### Completed
+
+**What we added:**
+
+- created new agent type: RouteDefinition
+- RouteDefinition fields:
+  - routeId
+  - startNodeName
+  - endNodeName
+  - pathNodeNames
+  - nodeActions
+
+**In Main:**
+
+- added routes population to store all RouteDefinition objects
+- added createRoute(...) to create and register a route
+- added getRoute(startNodeName, endNodeName) to find matching route
+
+**In TransportTask:**
+
+- added routeId
+- added route
+
+**Task logic:**
+
+- when a task is created/released, system calls getRoute(...)
+- if match found:
+  - task.route is assigned
+  - task.routeId is assigned
+- if no match found:
+  - warning is printed in trace
+
+**In Resource:**
+
+- added route
+- added currentRouteIndex = -1
+- added function logNextRouteStep()
+
+**In Source → On exit:**
+
+- copied route from taskToInject into agent.route
+- initialized agent.currentRouteIndex
+- printed route steps for validation
+
+**Startup:**
+
+- added sample routes with createRoute(...)
+- route examples were created to match current test task pairs
+
+**What this step gives us:**
+
+- tasks now use predefined routes, not only from/to
+- each route has ordered path steps
+- each step has an action label like STRAIGHT / TURN_RIGHT / UNLOAD
+- route data is transferred from task layer into Resource layer
+- trace can show route steps for each injected resource
+
+**Current limitation:**
+
+- route steps are only logged
+- AGV does not yet physically move node by node using these route steps
+- node names/actions are currently manual metadata for testing and future movement logic
+
 ---
 
 ## B — Parking system for modules
@@ -61,11 +124,11 @@ Now the simulation matches the real logistics flow.
 
 **Using:** a simple table like:
 
-| time | product | from | to         |
-|------|---------|------|------------|
-| 0    | A       | sub1 | assembly1  |
-| 10   | B       | sub2 | assembly4  |
-| 20   | A       | sub3 | assembly2  |
+| time | product | from | to        |
+| ---- | ------- | ---- | --------- |
+| 0    | A       | sub1 | assembly1 |
+| 10   | B       | sub2 | assembly4 |
+| 20   | A       | sub3 | assembly2 |
 
 Each row creates a TransportTask.
 
