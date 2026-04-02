@@ -966,6 +966,11 @@ agent.plannedDueTime = taskToInject.dueTime;
 agent.route = taskToInject.route;
 agent.currentRouteIndex = -1;
 
+agent.module = taskToInject.module;
+agent.moduleId = taskToInject.moduleId;
+agent.taskType = taskToInject.taskType;
+
+
 if (agent.route != null) {
     for (int i = 0; i < agent.route.pathNodeNames.size(); i++) {
         traceln(
@@ -975,7 +980,11 @@ if (agent.route != null) {
         );
     }
 }
-
+traceln("Injected resource for " + agent.taskType
+    + " module=" + agent.moduleId
+    + " from " + taskToInject.fromNodeName
+    + " to " + taskToInject.toNodeName);
+    
 traceln("Injected resource for task " + taskToInject.configId
     + " from " + taskToInject.fromNodeName
     + " to " + taskToInject.toNodeName);

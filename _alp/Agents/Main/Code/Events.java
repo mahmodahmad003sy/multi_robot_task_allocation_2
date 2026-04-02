@@ -1,8 +1,10 @@
 void initTasks()
 {/*ALCODESTART::1773451278476*/
-createDeliveryTask(19, "CYL6", "seizing4", "assemblystation1_endpoint2", 0, 120);
-createDeliveryTask(20, "CYL8", "seizing3", "subassemble2_endpoint3", 10, 150);
-createDeliveryTask(21, "CYL12", "seizing2", "subassemble6_endpoint3", 20, 180);
+initParkingSystem();
+
+createDeliveryCycleTask("cfg1", "A", "seizing2", "assemblystation1_endpoint1", 0, 120*minute());
+createDeliveryCycleTask("cfg2", "B", "seizing3", "subassemble2_endpoint3", 10*second(), 130*minute());
+createDeliveryCycleTask("cfg3", "C", "seizing4", "assemblystation1_endpoint2", 20*second(), 140*minute());
 /*ALCODEEND*/}
 
 void taskDispatcher()

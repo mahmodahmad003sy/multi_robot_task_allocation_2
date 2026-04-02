@@ -1,4 +1,4 @@
-double createDeliveryTask(int configId,String productType,String fromNodeName,String toNodeName,double releaseTime,double dueTime)
+double createDeliveryTask(String configId,String productType,String fromNodeName,String toNodeName,double releaseTime,double dueTime)
 {/*ALCODESTART::1773451095500*/
 TransportTask t = new TransportTask();
 
@@ -53,7 +53,7 @@ Node getNodeByName(String name)
     if (name.equals("seizing4")) return seizing4;
     if (name.equals("seizing5")) return seizing5;
     if (name.equals("seizing6")) return seizing6;
-
+    if (name.equals("parking1")) return parking1;
     if (name.equals("assemblystation1_endpoint1")) return assemblystation1_endpoint1;
     if (name.equals("assemblystation1_endpoint2")) return assemblystation1_endpoint2;
     if (name.equals("assemblystation1_endpoint3")) return assemblystation1_endpoint3;
@@ -103,16 +103,103 @@ Node getNodeByName(String name)
 
 /*ALCODEEND*/}
 
-double completeTask(TransportTask t)
+double completeTask(TransportTask task)
 {/*ALCODESTART::1773455387872*/
-activeTasks.remove(t);
-t.completed = true;
-finishedTasks.add(t);
+ activeTasks.remove(task);
+    task.completed = true;
+    finishedTasks.add(task);
 
-traceln("Completed task: " + t.configId
-    + " from=" + t.fromNodeName
-    + " to=" + t.toNodeName
-    + " at time=" + time());
+    if ("PICKUP_EMPTY_MODULE".equals(task.taskType)) {
+
+        task.module.state = "LOADED";
+        task.module.currentNodeName = task.toNodeName;
+
+        TransportTask deliveryTask = new TransportTask();
+
+        deliveryTask.configId = task.configId;
+        deliveryTask.productType = task.productType;
+        deliveryTask.fromNodeName = task.finalSourceNodeName;
+        deliveryTask.toNodeName = task.finalDestinationNodeName;
+        deliveryTask.releaseTime = time();
+        deliveryTask.dueTime = task.dueTime;
+        deliveryTask.taskType = "DELIVERY_LOADED_MODULE";
+        deliveryTask.assigned = false;
+        deliveryTask.completed = false;
+
+        deliveryTask.module = task.module;
+        deliveryTask.moduleId = task.moduleId;
+        deliveryTask.parkingNodeName = task.parkingNodeName;
+        deliveryTask.parentOrderId = task.parentOrderId;
+
+        RouteDefinition r = getRoute(deliveryTask.fromNodeName, deliveryTask.toNodeName);
+        if (r != null) {
+            deliveryTask.route = r;
+            deliveryTask.routeId = r.routeId;
+        } else {
+            traceln("WARNING: no route found for delivery task from "
+                + deliveryTask.fromNodeName + " to " + deliveryTask.toNodeName);
+        }
+
+        pendingTasks.add(deliveryTask);
+
+        traceln("TASK CREATED: " + deliveryTask.taskType
+            + " from=" + deliveryTask.fromNodeName
+            + " to=" + deliveryTask.toNodeName
+            + " module=" + deliveryTask.moduleId);
+    }
+    else if ("DELIVERY_LOADED_MODULE".equals(task.taskType)) {
+
+        task.module.state = "AT_STATION";
+        task.module.currentNodeName = task.toNodeName;
+
+        TransportTask returnTask = new TransportTask();
+
+        returnTask.configId = task.configId + "_RETURN";
+        returnTask.productType = task.productType;
+        returnTask.fromNodeName = task.toNodeName;
+        returnTask.toNodeName = task.parkingNodeName;
+        returnTask.releaseTime = time();
+        returnTask.dueTime = task.dueTime;
+        returnTask.taskType = "RETURN_EMPTY_MODULE";
+        returnTask.assigned = false;
+        returnTask.completed = false;
+
+        returnTask.module = task.module;
+        returnTask.moduleId = task.moduleId;
+        returnTask.parkingNodeName = task.parkingNodeName;
+        returnTask.parentOrderId = task.parentOrderId;
+
+        RouteDefinition r = getRoute(returnTask.fromNodeName, returnTask.toNodeName);
+        if (r != null) {
+            returnTask.route = r;
+            returnTask.routeId = r.routeId;
+        } else {
+            traceln("WARNING: no route found for return task from "
+                + returnTask.fromNodeName + " to " + returnTask.toNodeName);
+        }
+
+        pendingTasks.add(returnTask);
+
+        traceln("TASK CREATED: " + returnTask.taskType
+            + " from=" + returnTask.fromNodeName
+            + " to=" + returnTask.toNodeName
+            + " module=" + returnTask.moduleId);
+    }
+    else if ("RETURN_EMPTY_MODULE".equals(task.taskType)) {
+
+        task.module.state = "PARKED";
+        task.module.currentNodeName = task.toNodeName;
+        task.module.assigned = false;
+        task.module.currentOrderId = "";
+
+        traceln("MODULE PARKED: " + task.module.moduleId
+            + " at " + task.module.currentNodeName);
+    }
+
+    traceln("Completed task: " + task.configId
+        + " from=" + task.fromNodeName
+        + " to=" + task.toNodeName
+        + " at time=" + time());
 /*ALCODEEND*/}
 
 double createRoute(String  routeId,String  startNodeName,String  endNodeName,ArrayList<String> pathNodeNames,ArrayList<String> nodeActions)
@@ -138,5 +225,100 @@ for (RouteDefinition r : routes) {
     }
 }
 return null;
+/*ALCODEEND*/}
+
+CarrierModule createCarrierModule(String parkingNodeName)
+{/*ALCODESTART::1773685396116*/
+    CarrierModule m = new CarrierModule();
+
+    m.moduleId = "module" + (++moduleCounter);
+    m.state = "PARKED";
+    m.currentNodeName = parkingNodeName;
+    m.homeParkingNodeName = parkingNodeName;
+    m.assigned = false;
+    m.currentOrderId = "";
+
+    carrierModules.add(m);
+
+    traceln("MODULE CREATED: " + m.moduleId + " parked at " + parkingNodeName);
+    return m;
+/*ALCODEEND*/}
+
+CarrierModule getFreeModule()
+{/*ALCODESTART::1773685716560*/
+    for (CarrierModule m : carrierModules) {
+        if ("PARKED".equals(m.state) && !m.assigned) {
+            return m;
+        }
+    }
+    return null;
+/*ALCODEEND*/}
+
+TransportTask createDeliveryCycleTask(String configId,String productType,String sourceNodeName,String destinationNodeName,double releaseTime,double dueTime)
+{/*ALCODESTART::1773686265549*/
+CarrierModule m = getFreeModule();
+
+    if (m == null) {
+        traceln("WARNING: no free module available for order " + configId
+            + " from " + sourceNodeName + " to " + destinationNodeName);
+        return null;
+    }
+
+    m.assigned = true;
+    m.state = "RESERVED";
+    m.currentOrderId = configId;
+
+    TransportTask pickupTask = new TransportTask();
+
+    pickupTask.configId = configId;
+    pickupTask.productType = productType;
+    pickupTask.fromNodeName = m.currentNodeName;          // parking
+    pickupTask.toNodeName = sourceNodeName;               // pickup/startpoint
+    pickupTask.releaseTime = releaseTime;
+    pickupTask.dueTime = dueTime;
+    pickupTask.taskType = "PICKUP_EMPTY_MODULE";
+    pickupTask.assigned = false;
+    pickupTask.completed = false;
+
+    pickupTask.module = m;
+    pickupTask.moduleId = m.moduleId;
+    pickupTask.parkingNodeName = m.homeParkingNodeName;
+    pickupTask.finalSourceNodeName = sourceNodeName;
+    pickupTask.finalDestinationNodeName = destinationNodeName;
+    pickupTask.parentOrderId = configId;
+
+    RouteDefinition r = getRoute(pickupTask.fromNodeName, pickupTask.toNodeName);
+    if (r != null) {
+        pickupTask.route = r;
+        pickupTask.routeId = r.routeId;
+    } else {
+        traceln("WARNING: no route found for pickup task from "
+            + pickupTask.fromNodeName + " to " + pickupTask.toNodeName);
+    }
+
+    pendingTasks.add(pickupTask);
+
+    traceln("MODULE RESERVED: " + m.moduleId + " for order " + configId);
+    traceln("TASK CREATED: " + pickupTask.taskType
+        + " from=" + pickupTask.fromNodeName
+        + " to=" + pickupTask.toNodeName
+        + " module=" + pickupTask.moduleId);
+        
+        return pickupTask;
+/*ALCODEEND*/}
+
+double initParkingSystem()
+{/*ALCODESTART::1773689523345*/
+parkingNodeNames.clear();
+
+    parkingNodeNames.add("parking1");
+    // later if needed:
+    // parkingNodeNames.add("parking2");
+    // parkingNodeNames.add("parking3");
+    // parkingNodeNames.add("parking4");
+
+    for (int i = 0; i < 80; i++) {
+        createCarrierModule("parking1");
+    }
 /*ALCODEEND*/}
 

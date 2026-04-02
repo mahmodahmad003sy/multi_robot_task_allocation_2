@@ -26,6 +26,7 @@ n2.add("node22");
 n2.add("node23");
 
 ArrayList<String> a2 = new ArrayList<>();
+
 a2.add("STRAIGHT");
 a2.add("STRAIGHT");
 a2.add("UNLOAD");
@@ -54,7 +55,31 @@ createRoute(
     "subassemble6_endpoint3",
     n3,
     a3
-);]]></StartupCode>
+);
+
+///////////////////////////////
+//PARKING
+
+createRoute(
+    "route_parking1_to_seizing2",
+    "parking1",
+    "seizing2",
+    new ArrayList<>(java.util.Arrays.asList("parking1", "node19", "node52", "node47", "node2", "node48", "node1", "node54","node4","node21","node42","node22","node100", "seizing2") ),
+    new ArrayList<>(java.util.Arrays.asList("START","TURN_LEFT","STRAIGHT","TURN_RIGHT", "STRAIGHT", "TURN_LEFT ","TURN_RIGHT",  "STRAIGHT","TURN_LEFT","STRAIGHT","STRAIGHT", "TURN_RIGHT","TURN_RIGHT", "PICKUP") )
+);
+
+createRoute(
+    "route_subassemble1_endpoint1_to_parking1",
+    "subassemble1_endpoint1",
+    "parking1",
+    new ArrayList<>(java.util.Arrays.asList("assemblystation1_endpoint1", "node71", "node38","node39", "node70","node69", "node32","node33", "node68","node30","node28", "node26","node67","node66", "node68","node17","node18", "node65","node64","node114", "node111","node110","node63", "node102",
+    "node104","node62","node98", "node16","node101","node59", "node58","node49","node48", "node53","node52","node19","parking1") ),
+	
+	new ArrayList<>( java.util.Arrays.asList("UNLOAD", "node71", "node38","node39", "node70","node69", "node32","node33", "node68","node30","node28", "STRAIGHT","STRAIGHT","STRAIGHT", "STRAIGHT","STRAIGHT","STRAIGHT", "STRAIGHT","STRAIGHT","STRAIGHT", "STRAIGHT","STRAIGHT","STRAIGHT", "STRAIGHT",
+    "STRAIGHT","STRAIGHT","STRAIGHT", "STRAIGHT","TURN_LEFT","STRAIGHT", "TURN_RIGHT","STRAIGHT","STRAIGHT", "TURN_RIGHT","TURN_LEFT","TURN_RIGHT","parking1") )
+);
+                              
+]]></StartupCode>
 	<Generic>false</Generic>
 	<GenericParameter>
 		<Id>1771957665720</Id>

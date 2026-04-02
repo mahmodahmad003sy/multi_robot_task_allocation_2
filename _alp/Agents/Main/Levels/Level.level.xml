@@ -7652,7 +7652,7 @@
 				<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
 				<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
 			</Path>
-			<Path SourceId="1773072771953" TargetId="1773073308754">
+			<Path SourceId="1773072771953" TargetId="1773685626713">
 				<Id>1773072792358</Id>
 				<Name><![CDATA[path49]]></Name>
 				<X>1119</X>
@@ -7691,17 +7691,17 @@
 						<Z>0</Z>
 					</Point>
 					<Point>
-						<X>-65</X>
+						<X>-29</X>
 						<Y>0</Y>
 						<Z>0</Z>
 					</Point>
 					<Point>
-						<X>-40</X>
+						<X>-4</X>
 						<Y>0</Y>
 						<Z>0</Z>
 					</Point>
 					<Point>
-						<X>-90</X>
+						<X>-54</X>
 						<Y>0</Y>
 						<Z>0</Z>
 					</Point>
@@ -8507,7 +8507,7 @@
 					<X>10</X>
 					<Y>0</Y>
 				</Label>
-				<PublicFlag>true</PublicFlag>
+				<PublicFlag>false</PublicFlag>
 				<PresentationFlag>true</PresentationFlag>
 				<ShowLabel>false</ShowLabel>
 				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
@@ -14840,6 +14840,180 @@
 					<Unit Class="SpeedUnits">MPS</Unit>
 				</SpeedLimitValue>
 			</PointNode>
+			<PointNode>
+				<Id>1773685626713</Id>
+				<Name><![CDATA[node19]]></Name>
+				<X>1080</X>
+				<Y>373</Y>
+				<Label>
+					<X>10</X>
+					<Y>0</Y>
+				</Label>
+				<PublicFlag>true</PublicFlag>
+				<PresentationFlag>true</PresentationFlag>
+				<ShowLabel>false</ShowLabel>
+				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+				<Z>0</Z>
+				<FakeNode>true</FakeNode>
+				<Lock>false</Lock>
+				<Color>-14774017</Color>
+				<Radius>10</Radius>
+				<SpeedLimit>false</SpeedLimit>
+				<SpeedLimitValue Class="UnitValue">
+					<Value Class="Double">10</Value>
+					<Unit Class="SpeedUnits">MPS</Unit>
+				</SpeedLimitValue>
+			</PointNode>
+			<Path SourceId="1773685595494" TargetId="1773685626713">
+				<Id>1773685625072</Id>
+				<Name><![CDATA[path133]]></Name>
+				<X>1080</X>
+				<Y>410</Y>
+				<Label>
+					<X>10</X>
+					<Y>0</Y>
+				</Label>
+				<PublicFlag>true</PublicFlag>
+				<PresentationFlag>true</PresentationFlag>
+				<ShowLabel>false</ShowLabel>
+				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+				<Z>0</Z>
+				<LineColor>-14774017</LineColor>
+				<LineMaterial>null</LineMaterial>
+				<LineWidth>1</LineWidth>
+				<PathType>dashedLine</PathType>
+				<Width Class="UnitValue">
+					<Value Class="Double">1</Value>
+					<Unit Class="LengthUnits">METER</Unit>
+				</Width>
+				<Points>
+					<Point>
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>0</X>
+						<Y>25</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>0</X>
+						<Y>-25</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>0</X>
+						<Y>-27</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>0</X>
+						<Y>-2</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>0</X>
+						<Y>-52</Y>
+						<Z>0</Z>
+					</Point>
+				</Points>
+				<Bidirectional>true</Bidirectional>
+				<SpeedLimit>false</SpeedLimit>
+				<SpeedLimitValue Class="CodeUnitValue">
+					<Code><![CDATA[10.0]]></Code>
+					<Unit Class="SpeedUnits">MPS</Unit>
+				</SpeedLimitValue>
+				<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
+				<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
+			</Path>
+			<PointNode>
+				<Id>1773685595494</Id>
+				<Name><![CDATA[parking1]]></Name>
+				<X>1080</X>
+				<Y>410</Y>
+				<Label>
+					<X>10</X>
+					<Y>0</Y>
+				</Label>
+				<PublicFlag>true</PublicFlag>
+				<PresentationFlag>true</PresentationFlag>
+				<ShowLabel>false</ShowLabel>
+				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+				<Z>0</Z>
+				<FakeNode>false</FakeNode>
+				<Lock>false</Lock>
+				<Color>-16777216</Color>
+				<Radius>10</Radius>
+				<SpeedLimit>false</SpeedLimit>
+				<SpeedLimitValue Class="UnitValue">
+					<Value Class="Double">10</Value>
+					<Unit Class="SpeedUnits">MPS</Unit>
+				</SpeedLimitValue>
+			</PointNode>
+			<Path SourceId="1773685626713" TargetId="1773073308754">
+				<Id>1773685626717</Id>
+				<Name><![CDATA[path134]]></Name>
+				<X>1070</X>
+				<Y>373</Y>
+				<Label>
+					<X>10</X>
+					<Y>0</Y>
+				</Label>
+				<PublicFlag>true</PublicFlag>
+				<PresentationFlag>true</PresentationFlag>
+				<ShowLabel>false</ShowLabel>
+				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+				<Z>0</Z>
+				<LineColor>-16744320</LineColor>
+				<LineMaterial>null</LineMaterial>
+				<LineWidth>1</LineWidth>
+				<PathType>line</PathType>
+				<Width Class="UnitValue">
+					<Value Class="Double">1</Value>
+					<Unit Class="LengthUnits">METER</Unit>
+				</Width>
+				<Points>
+					<Point>
+						<X>0</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>25</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>-25</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>-16</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>9</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+					<Point>
+						<X>-41</X>
+						<Y>0</Y>
+						<Z>0</Z>
+					</Point>
+				</Points>
+				<Bidirectional>true</Bidirectional>
+				<SpeedLimit>false</SpeedLimit>
+				<SpeedLimitValue Class="CodeUnitValue">
+					<Code><![CDATA[10.0]]></Code>
+					<Unit Class="SpeedUnits">MPS</Unit>
+				</SpeedLimitValue>
+				<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
+				<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
+			</Path>
 		</Presentation>
 		<Z>0</Z>
 	</Network>
