@@ -42,6 +42,18 @@
 			<Parameter>
 				<ParameterName>agv_amount</ParameterName>
 			</Parameter>
+			<Parameter>
+				<ParameterName>mainline_speed</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>seizingNodes</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>subassembleNodes</ParameterName>
+			</Parameter>
+			<Parameter>
+				<ParameterName>conveyorNodes</ParameterName>
+			</Parameter>
 		</Parameters>
 		<PresentationProperties>
 			<EnableZoomAndPanning>true</EnableZoomAndPanning>

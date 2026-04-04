@@ -2,6 +2,47 @@
 <ActiveObjectClass>
 	<Id>1771957665714</Id>
 	<Name><![CDATA[Main]]></Name>
+	<StartupCode><![CDATA[seizingNodes.add(seizing2);
+seizingNodes.add(seizing3);
+seizingNodes.add(seizing4);
+seizingNodes.add(seizing5);
+seizingNodes.add(seizing6);
+
+subassembleNodes.add(subassemble1_endpoint1);
+subassembleNodes.add(subassemble1_endpoint2);
+subassembleNodes.add(subassemble1_endpoint3);
+subassembleNodes.add(subassemble1_endpoint4);
+subassembleNodes.add(subassemble2_endpoint1);
+subassembleNodes.add(subassemble2_endpoint2);
+subassembleNodes.add(subassemble2_endpoint3);
+subassembleNodes.add(subassemble2_endpoint4);
+subassembleNodes.add(subassemble3_endpoint1);
+subassembleNodes.add(subassemble3_endpoint2);
+subassembleNodes.add(subassemble3_endpoint3);
+subassembleNodes.add(subassemble3_endpoint4);
+subassembleNodes.add(subassemble4_endpoint1);
+subassembleNodes.add(subassemble4_endpoint2);
+subassembleNodes.add(subassemble4_endpoint3);
+subassembleNodes.add(subassemble4_endpoint4);
+subassembleNodes.add(subassemble4_endpoint5);
+subassembleNodes.add(subassemble5_endpoint1);
+subassembleNodes.add(subassemble5_endpoint2);
+subassembleNodes.add(subassemble5_endpoint3);
+subassembleNodes.add(subassemble5_endpoint4);
+subassembleNodes.add(subassemble5_endpoint5);
+subassembleNodes.add(subassemble6_endpoint1);
+subassembleNodes.add(subassemble6_endpoint2);
+subassembleNodes.add(subassemble6_endpoint3);
+subassembleNodes.add(subassemble6_endpoint4);
+
+conveyorNodes.add(subconveyor1);
+conveyorNodes.add(subconveyor2);
+conveyorNodes.add(subconveyor3);
+conveyorNodes.add(subconveyor4);
+conveyorNodes.add(subconveyor5);
+conveyorNodes.add(subconveyor6);
+
+traceln("subassembleNodes: " + subassembleNodes);]]></StartupCode>
 	<Generic>false</Generic>
 	<GenericParameter>
 		<Id>1771957665720</Id>
@@ -93,6 +134,8 @@
 	<CurrentLevel>1771957665721</CurrentLevel>
 	<ConnectionsId>1771957665715</ConnectionsId>
 	<Variables xmlns:al="http://anylogic.com"/>
+	<DynamicEvents xmlns:al="http://anylogic.com"/>
+	<Functions xmlns:al="http://anylogic.com"/>
 	<AgentLinks>
 		<AgentLink>
 			<Id>1771957665715</Id>
